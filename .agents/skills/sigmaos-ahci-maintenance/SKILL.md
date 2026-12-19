@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ahci-maintenance
-description: Maintain SigmaOS-ahci (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-ahci (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-ahci Maintenance & Parity Skill
