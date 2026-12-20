@@ -1,6 +1,6 @@
 # SigmaOS-ahci
 
-GitHub description is a placeholder; component scope remains unclassified.
+SATA/AHCI controller support.
 
 ## Overview
 

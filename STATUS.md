@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** SATA/AHCI controller support.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-ahci` · Version `0.1.0` · Kind `hardware_driver` · Category `Device Drivers`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
