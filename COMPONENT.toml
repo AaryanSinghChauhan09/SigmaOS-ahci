@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-ahci"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub — consolidated into SigmaOS-kernel"
 version = "0.1.0"
 tier = 2
 

@@ -1,6 +1,6 @@
 # SigmaOS-ahci
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Scaffold stub — consolidated into SigmaOS-kernel
 - **Language:** Rust · **Maturity:** unknown
 - **Implementation:** Rust crate — 1 source file(s), ~131 non-empty LOC
 - **Tests:** none detected
