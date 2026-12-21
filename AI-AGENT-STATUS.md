@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-ahci
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Scaffold stub — consolidated into SigmaOS-kernel
 - **Implementation:** Rust — 1 source file(s), ~131 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(readme): regenerate — Quick start + What's next sections (2026-12-21)
+- **Last commit:** docs: replace placeholder component description with real scope (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
