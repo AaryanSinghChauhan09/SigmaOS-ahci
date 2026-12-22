@@ -3,7 +3,7 @@ name = "sigmaos_ahci"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS ahci component"
+description = "Scaffold stub — consolidated into SigmaOS-kernel"
 
 [lib]
 name = "sigmaos_ahci"
